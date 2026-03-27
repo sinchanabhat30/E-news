@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: navy;
+}
+
+.section {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Section styles */
+.breaking {
+    border-left: 6px solid red;
+}
+
+.highlight {
+    border-left: 6px solid green;
+}
+
+.weather {
+    border-left: 6px solid orange;
+}
+
+.readmore {
+    border-left: 6px solid purple;
+}
+
+/* Heading colors */
+.breaking h2 { color: red; }
+.highlight h2 { color: green; }
+.weather h2 { color: orange; }
+.readmore h2 { color: purple; }
+
+table {
+    width: 200px;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+    padding: 5px;
+    text-align: left;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+small {
+    color: gray;
+}
